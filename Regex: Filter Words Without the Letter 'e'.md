@@ -27,9 +27,9 @@ for word in items:
 print(filtered)
 ```
 ## Output
-'''
+```
 ['goal', 'sit']
-'''
+```
 
 ## Result
 The words without the letter e are goal and sit.
