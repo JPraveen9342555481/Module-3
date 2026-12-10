@@ -14,7 +14,23 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+```python
+import re
+
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+filtered = []
+
+for word in items:
+    if not re.search(r'e', word):
+        filtered.append(word)
+
+print(filtered)
+```
 ## Output
+'''
+['goal', 'sit']
+'''
 
 ## Result
+The words without the letter e are goal and sit.
+Successfully Created!
